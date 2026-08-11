@@ -1,0 +1,34 @@
+# Secrets -- never commit these
+.env
+.env.*
+
+# Terraform state and local cache
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/*.tfplan
+
+# LocalStack local data
+localstack-data/
+
+# Lambda build artifacts and installed dependencies
+lambda/process_image.zip
+lambda/process_image/__pycache__/
+lambda/process_image/bin/
+lambda/process_image/*.dist-info/
+lambda/process_image/boto3*
+lambda/process_image/botocore*
+lambda/process_image/s3transfer*
+lambda/process_image/jmespath*
+lambda/process_image/python_dateutil*
+lambda/process_image/dateutil*
+lambda/process_image/six*
+lambda/process_image/urllib3*
+lambda/process_image/PIL/
+lambda/process_image/Pillow*
+lambda/process_image/pillow*
+
+# OS files
+.DS_Store
+Thumbs.db
